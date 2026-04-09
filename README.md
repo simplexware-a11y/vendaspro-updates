@@ -1,1 +1,1 @@
-# vendaspro-updates
+Repositório de atualizações do VendasPro
